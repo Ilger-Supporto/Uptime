@@ -1,7 +1,7 @@
 url: $MTA1
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-09T15:08:33.974Z
+status: up
+code: 200
+responseTime: 122
+lastUpdated: 2026-12-10T05:39:42.254Z
 startTime: 2023-03-09T07:01:57.000Z
 generator: Upptime <https://github.com/upptime/upptime>
